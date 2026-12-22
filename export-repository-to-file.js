@@ -129,6 +129,8 @@ async function main() {
     }
 }
 
+module.exports = {retrieveExclusionPatterns, isExcluded, isSpecialFile, processProject};
+
 if (require.main === module) {
     main();
 }

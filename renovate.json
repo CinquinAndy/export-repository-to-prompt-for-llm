@@ -1,7 +1,13 @@
 {
   "extends": [
-    "config:base"
+    "config:recommended"
   ],
+  "minimumReleaseAge": "1 day",
+  "internalChecksFilter": "strict",
+  "osvVulnerabilityAlerts": true,
+  "vulnerabilityAlerts": {
+    "minimumReleaseAge": null
+  },
   "packageRules": [
     {
       "matchUpdateTypes": ["minor", "patch"],
@@ -11,13 +17,13 @@
       "automergeStrategy": "squash"
     },
     {
-      "matchFiles": ["package.json"],
+      "matchFileNames": ["package.json"],
       "matchDepTypes": ["dependencies", "devDependencies"],
       "matchUpdateTypes": ["minor", "patch"],
       "groupName": "JS dependencies"
     },
     {
-      "matchFiles": ["requirements.txt"],
+      "matchFileNames": ["requirements.txt"],
       "matchUpdateTypes": ["minor", "patch"],
       "groupName": "Python dependencies"
     }
